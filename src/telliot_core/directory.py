@@ -63,20 +63,10 @@ class ContractInfo(Serializable):
                     url = "https://api-sepolia.etherscan.io"
                 elif chain_id == 5000:
                     url = "https://explorer.mantle.xyz/"
-                elif chain_id == 59144:
-                    url = "https://lineascan.build"
                 elif chain_id == 2522:
                     url = "https://api-holesky.fraxscan.com"
                 elif chain_id == 252:
                     url = "https://api.fraxscan.com"
-                elif chain_id == 2046399126:
-                    url = "https://elated-tan-skat.explorer.mainnet.skalenodes.com"
-                elif chain_id == 59141:
-                    url = "https://api-sepolia.lineascan.build"
-                elif chain_id == 324:
-                    url = "https://block-explorer-api.mainnet.zksync.io"
-                elif chain_id == 300:
-                    url = "https://block-explorer-api.sepolia.zksync.io"
                 elif chain_id == 80002:
                     url = "https://api-amoy.polygonscan.com/"
                 elif chain_id == 11155420:
@@ -89,12 +79,8 @@ class ContractInfo(Serializable):
                     url = "https://api-sepolia.basescan.org/"
                 elif chain_id == 60808:
                     url = "https://explorer.gobob.xyz:443"
-                elif chain_id == 919:
-                    url = "https://sepolia.explorer.mode.network:443"
                 elif chain_id == 808813:
                     url = "https://bob-sepolia.explorer.gobob.xyz/"
-                elif chain_id == 534352:
-                    url = "https://rpc.scroll.io"
                 elif chain_id == 8453:
                     url = "https://base.llamarpc.com"
                 else:
