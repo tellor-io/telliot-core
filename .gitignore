@@ -167,3 +167,6 @@ node_modules/
 # MacOS
 .DS_Store
 bin/act
+
+# Hermes agent files
+.hermes/
