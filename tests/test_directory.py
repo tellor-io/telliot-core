@@ -30,7 +30,7 @@ def test_contract_directory():
     master = cd.find(name="tellorx-master")[0]
     assert isinstance(master.get_abi(), list)
 
-    treasury = cd.find(address="0x2dB91443f2b562B8b2B2e8E4fC0A3EDD6c195147")[0]
+    treasury = cd.find(address="0x3b0f3eaEFaAc9f8F7FDe406919ecEb5270fE0607")[0]
     assert isinstance(treasury.get_abi(0), list)
 
     tellorx = cd.find(name="tellorx")

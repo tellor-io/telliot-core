@@ -45,62 +45,30 @@ class ContractInfo(Serializable):
                 address = self.address[chain_id]
                 if chain_id == 1:
                     url = "https://api.etherscan.io"
-                elif chain_id == 3:
-                    url = "https://api-ropsten.etherscan.io"
-                elif chain_id == 4:
-                    url = "https://api-rinkeby.etherscan.io"
-                elif chain_id == 5:
-                    url = "https://api-goerli.etherscan.io"
-                elif chain_id == 42:
-                    url = "https://api-kovan.etherscan.io"
                 elif chain_id == 137:
                     url = "https://api.polygonscan.com"
-                elif chain_id == 420:
-                    url = "https://goerli-optimism.etherscan.io/"
-                elif chain_id == 80001:
-                    url = "https://api-testnet.polygonscan.com"
                 elif chain_id == 42161:
                     url = "https://api.arbiscan.io/"
-                elif chain_id == 421613:
-                    url = "https://goerli.arbiscan.io/"
                 elif chain_id == 10200:
                     url = "https://blockscout.chiadochain.net/"
                 elif chain_id == 100:
                     url = "https://api.gnosisscan.io"
                 elif chain_id == 10:
                     url = "https://optimistic.etherscan.io/"
-                elif chain_id == 3141:
-                    url = "https://hyperspace.filfox.info/en"
                 elif chain_id == 314159:
                     url = "https://calibration.filfox.info/en"
                 elif chain_id == 314:
                     url = "https://filfox.info/en"
                 elif chain_id == 11155111:
                     url = "https://api-sepolia.etherscan.io"
-                elif chain_id == 3441005:
-                    url = "https://manta-testnet.calderaexplorer.xyz"
-                elif chain_id == 84531:
-                    url = "https://api-goerli.basescan.org/"
-                elif chain_id == 5001:
-                    url = "https://explorer.testnet.mantle.xyz/"
                 elif chain_id == 5000:
                     url = "https://explorer.mantle.xyz/"
-                elif chain_id == 2442:
-                    url = "https://cardona-zkevm.polygonscan.com/"
-                elif chain_id == 1101:
-                    url = "https://zkevm.polygonscan.com/"
-                elif chain_id == 59140:
-                    url = "https://goerli.lineascan.build"
                 elif chain_id == 59144:
                     url = "https://lineascan.build"
                 elif chain_id == 2522:
                     url = "https://api-holesky.fraxscan.com"
                 elif chain_id == 252:
                     url = "https://api.fraxscan.com"
-                elif chain_id == 1998:
-                    url = "https://testnet.kyotoscan.io"
-                elif chain_id == 1444673419:
-                    url = "https://juicy-low-small-testnet.explorer.testnet.skalenodes.com"
                 elif chain_id == 2046399126:
                     url = "https://elated-tan-skat.explorer.mainnet.skalenodes.com"
                 elif chain_id == 59141:
@@ -119,28 +87,16 @@ class ContractInfo(Serializable):
                     url = "https://explorer.sepolia.mantle.xyz/"
                 elif chain_id == 84532:
                     url = "https://api-sepolia.basescan.org/"
-                elif chain_id == 111:
-                    url = "https://testnet-explorer.gobob.xyz:443"
                 elif chain_id == 60808:
                     url = "https://explorer.gobob.xyz:443"
                 elif chain_id == 919:
                     url = "https://sepolia.explorer.mode.network:443"
-                elif chain_id == 1918988905:
-                    url = "https://testnet.rpc.rarichain.org/http"
-                elif chain_id == 41:
-                    url = "https://testnet.telos.net/evm"
-                elif chain_id == 2340:
-                    url = "https://testnet-rpc.atleta.network:9944"
-                elif chain_id == 842:
-                    url = "https://rpc.testnet.taraxa.io"
                 elif chain_id == 808813:
                     url = "https://bob-sepolia.explorer.gobob.xyz/"
                 elif chain_id == 534352:
                     url = "https://rpc.scroll.io"
                 elif chain_id == 8453:
                     url = "https://base.llamarpc.com"
-                elif chain_id == 1135:
-                    url = "https://blockscout.lisk.com/"
                 else:
                     raise ValueError(f"Could not retrieve ABI using chain_id {chain_id}")
 

@@ -26,7 +26,7 @@ class MainConfig(ConfigOptions):
     loglevel: Literal["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"] = "INFO"
 
     #: Select chain id
-    chain_id: int = 5
+    chain_id: int = 1
 
 
 @dataclass
@@ -96,14 +96,14 @@ class TelliotConfig(Base):
 def override_test_config(cfg: TelliotConfig, write: bool = False) -> TelliotConfig:
     """Override config with test configuration
 
-    Returns a rinkeby test configuration, using github secrets if they are defined
+    Returns a sepolia test configuration, using github secrets if they are defined
 
     FOR DEVELOPMENT USE ONLY
-    Overrides the current configuration with rinkeby test config.
+    Overrides the current configuration with sepolia test config.
     Also handles overrides for github secret keys.
     """
 
-    # Override configuration for rinkeby testnet
+    # Override configuration for sepolia testnet
     override_main = False
     if cfg.main.chain_id != 11155111:
         cfg.main.chain_id = 11155111

@@ -32,20 +32,6 @@ default_chain_list = [
         currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
     ),
     Chain(
-        chain_id=3,
-        name="Ethereum Testnet Ropsten",
-        chain="ETH",
-        network="ropsten",
-        currency=EVMCurrency(name="Ropsten Ether", symbol="ROP", decimals=18),
-    ),
-    Chain(
-        chain_id=4,
-        name="Ethereum Testnet Rinkeby",
-        chain="ETH",
-        network="rinkeby",
-        currency=EVMCurrency(name="Rinkeby Ether", symbol="RIN", decimals=18),
-    ),
-    Chain(
         chain_id=137,
         name="Matic(Polygon) Mainnet",
         chain="Matic(Polygon)",
@@ -53,46 +39,11 @@ default_chain_list = [
         currency=EVMCurrency(name="Matic", symbol="MATIC", decimals=18),
     ),
     Chain(
-        chain_id=69,
-        name="Optimism Kovan",
-        chain="Optimism",
-        network="testnet (public)",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=1666600000,
-        name="Harmony Mainnet",
-        chain="Harmony",
-        network="mainnet",
-        currency=EVMCurrency(name="Harmony ONE", symbol="ONE", decimals=18),
-    ),
-    Chain(
-        chain_id=1666700000,
-        name="Harmony Testnet",
-        chain="Harmony",
-        network="testnet",
-        currency=EVMCurrency(name="Harmony ONE", symbol="ONE", decimals=18),
-    ),
-    Chain(
-        chain_id=421611,
-        name="Arbitrum Rinkeby",
-        chain="Arbitrum",
-        network="testnet",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
         chain_id=42161,
         name="Arbitrum One",
         chain="Arbitrum",
         network="mainnet",
         currency=EVMCurrency(name="Arbitrum Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=421613,
-        name="Arbitrum Goerli",
-        chain="Arbitrum-goerli",
-        network="testnet-goerli",
-        currency=EVMCurrency(name="Arbitrum Goerli Ether", symbol="AGOR", decimals=18),
     ),
     Chain(
         chain_id=10200,
@@ -114,20 +65,6 @@ default_chain_list = [
         chain="optimism",
         network="mainnet",
         currency=EVMCurrency(name="Optimism Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=420,
-        name="optimism-goerli",
-        chain="optimism-goerli",
-        network="testnet-goerli",
-        currency=EVMCurrency(name="Optimism Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=3141,
-        name="filecoin-hyperspace",
-        chain="filecoin-hyperspace",
-        network="testnet",
-        currency=EVMCurrency(name="Testnet Filecoin", symbol="FIL", decimals=18),
     ),
     Chain(
         chain_id=314159,
@@ -165,53 +102,11 @@ default_chain_list = [
         currency=EVMCurrency(name="PulseChain tPLS", symbol="tPLS", decimals=18),
     ),
     Chain(
-        chain_id=3441005,
-        name="manta-testnet",
-        chain="manta-testnet",
-        network="testnet",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=84531,
-        name="base-goerli",
-        chain="base-goerli",
-        network="testnet",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=5001,
-        name="mantle-testnet",
-        chain="mantle-testnet",
-        network="testnet",
-        currency=EVMCurrency(name="Mantle", symbol="MNT", decimals=18),
-    ),
-    Chain(
         chain_id=5000,
         name="mantle",
         chain="mantle",
         network="mainnet",
         currency=EVMCurrency(name="Mantle", symbol="MNT", decimals=18),
-    ),
-    Chain(
-        chain_id=2442,
-        name="Polygon zkEVM Cardona Testnet",
-        chain="cardona",
-        network="testnet",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=1101,
-        name="Polygon zkEVM",
-        chain="zkEVM",
-        network="mainnet",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=59140,
-        name="Linea Goerli",
-        chain="Linea Goerli",
-        network="testnet",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
     ),
     Chain(
         chain_id=59144,
@@ -233,20 +128,6 @@ default_chain_list = [
         chain="Fraxtal Mainnet",
         network="mainnet",
         currency=EVMCurrency(name="Frax Ether", symbol="frxETH", decimals=18),
-    ),
-    Chain(
-        chain_id=1998,
-        name="Kyoto Testnet",
-        chain="Kyoto Testnet",
-        network="testnet",
-        currency=EVMCurrency(name="KYOTO", symbol="KYOTO", decimals=18),
-    ),
-    Chain(
-        chain_id=1444673419,
-        name="Skale Europa Testnet",
-        chain="Skale Europa Testnet",
-        network="testnet",
-        currency=EVMCurrency(name="Skale Fuel", symbol="sFUEL", decimals=18),
     ),
     Chain(
         chain_id=2046399126,
@@ -312,13 +193,6 @@ default_chain_list = [
         currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
     ),
     Chain(
-        chain_id=111,
-        name="puff-bob-jznbxtoq7h",
-        chain="BOB",
-        network="testnet",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
         chain_id=60808,
         name="BOB",
         chain="BOB",
@@ -331,34 +205,6 @@ default_chain_list = [
         chain="mode",
         network="testnet",
         currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=1918988905,
-        name="Rari Testnet",
-        chain="rari",
-        network="testnet",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
-    Chain(
-        chain_id=41,
-        name="Telos EVM Testnet",
-        chain="telos",
-        network="testnet",
-        currency=EVMCurrency(name="Telos", symbol="TLOS", decimals=18),
-    ),
-    Chain(
-        chain_id=2340,
-        name="Atleta Testnet",
-        chain="atleta",
-        network="testnet",
-        currency=EVMCurrency(name="Atleta", symbol="ATLA", decimals=18),
-    ),
-    Chain(
-        chain_id=842,
-        name="Taraxa Testnet",
-        chain="taraxa",
-        network="testnet",
-        currency=EVMCurrency(name="Taraxa", symbol="TARA", decimals=18),
     ),
     Chain(
         chain_id=808813,
@@ -381,13 +227,6 @@ default_chain_list = [
         network="mainnet",
         currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
     ),
-    Chain(
-        chain_id=1135,
-        name="Lisk",
-        chain="lisk",
-        network="mainnet",
-        currency=EVMCurrency(name="Ether", symbol="ETH", decimals=18),
-    ),
 ]
 
 
@@ -402,7 +241,7 @@ class ChainList(ConfigOptions):
 
     chains: List[Chain] = field(default_factory=lambda: default_chain_list)
 
-    def get_chain(self, chain: str = "ETH", network: str = "rinkeby") -> Optional[Chain]:
+    def get_chain(self, chain: str = "ETH", network: str = "mainnet") -> Optional[Chain]:
         """Get chain"""
 
         for ch in self.chains:
