@@ -46,9 +46,9 @@ def set(chain_id: Optional[int]) -> None:
 
 @config.command()
 def testconfig() -> None:
-    """Custom configuration for rinkeby testing on git.
+    """Custom configuration for sepolia testing on git.
 
-    Modifies the configuration files to use a rinkeby test
+    Modifies the configuration files to use a sepolia test
     configuration, using github secrets if they are defined
 
     FOR DEVELOPMENT USE ONLY.
